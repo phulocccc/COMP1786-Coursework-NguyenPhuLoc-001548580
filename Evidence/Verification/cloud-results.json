@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Cloud catalogue readable by paired User",
+    "status": "PASS"
+  },
+  {
+    "name": "Read-only token cannot upload",
+    "status": "PASS"
+  },
+  {
+    "name": "Service caller cannot retrieve pairing credentials",
+    "status": "PASS"
+  },
+  {
+    "name": "Invalid calendar date rejected by cloud",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin snapshot stores events and sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "Stale snapshot rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "Replacement snapshot propagates deletions",
+    "status": "PASS"
+  }
+]

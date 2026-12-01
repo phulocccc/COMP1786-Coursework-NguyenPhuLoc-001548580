@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Admin session created and linked to event",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin session edits persist",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin session description search",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin combined name date organiser search",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin app confirms real cloud upload",
+    "status": "PASS"
+  }
+]

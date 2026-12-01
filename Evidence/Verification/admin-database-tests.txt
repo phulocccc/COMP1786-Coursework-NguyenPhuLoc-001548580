@@ -1,0 +1,18 @@
+PASS: Fresh SQLite database is empty
+PASS: Multiple events persist in SQLite
+PASS: Event name search ignores case
+PASS: Description date organiser filters combine
+PASS: Search parameters are not executable SQL
+PASS: Percent search is treated as literal text
+PASS: Database rejects duplicate normalised name and date
+PASS: Session count follows event relationship
+PASS: Session edit and description search persist
+PASS: Event edits survive closing and reopening database
+PASS: Sessions survive closing and reopening database
+PASS: Cloud snapshot includes linked sessions
+PASS: Deleting session updates event count
+PASS: Deleting event cascades to its sessions
+PASS: Cascade deletion preserves other events
+PASS: Local changes advance cloud revision
+PASS: Foreign key rejects orphan session
+PASS: 17 on-device database checks

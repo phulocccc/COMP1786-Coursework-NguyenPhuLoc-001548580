@@ -1,0 +1,42 @@
+# Operating-system and IDE files
+.DS_Store
+Thumbs.db
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# Android and Gradle generated files
+**/.gradle/
+**/build/
+**/local.properties
+**/*.apk
+**/*.aab
+
+# Flutter generated files
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/coverage/
+
+# Node, Next.js, and Cloudflare generated files
+**/node_modules/
+**/.next/
+**/.wrangler/
+**/dist/
+
+# Runtime secrets and private configuration
+**/.env
+**/.env.*
+**/.dev.vars
+**/.dev.vars.*
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+**/*.key
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/.cache/

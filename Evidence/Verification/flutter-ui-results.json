@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Flutter empty search result handled",
+    "status": "PASS"
+  },
+  {
+    "name": "Flutter event name search",
+    "status": "PASS"
+  },
+  {
+    "name": "Flutter favourites list contains selected event",
+    "status": "PASS"
+  },
+  {
+    "name": "Flutter favourite survives full process restart",
+    "status": "PASS"
+  },
+  {
+    "name": "Flutter shows Admin session schedule",
+    "status": "PASS"
+  },
+  {
+    "name": "Flutter date picker opens",
+    "status": "PASS"
+  }
+]
